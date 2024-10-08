@@ -39,7 +39,6 @@ install with home manager
 - [ydotool](https://github.com/ReimuNotMoe/ydotool) - Command-line automation tool
 - [brightnessctl](https://github.com/Hummer12007/brightnessctl) - Read and control brightness
 - [cliphist](https://github.com/sentriz/cliphist) - Clipboard history manager
-- [hyprshade](https://github.com/loqusion/hyprshade) - Hyprland shade configuration tool
 - [wl-screenrec](https://github.com/russelltg/wl-screenrec) - High performance screen recorder
 
 #### Setup configuration with ags
